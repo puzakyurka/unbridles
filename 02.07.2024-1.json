@@ -1,0 +1,25 @@
+{
+    "name": "Carol Yang MD",
+    "age": 11,
+    "address": {
+        "street": "Jason Forges",
+        "city": "Campbellborough",
+        "state": "Vermont",
+        "zip": "70702"
+    },
+    "contact": {
+        "phone": "001-783-204-0741x51012",
+        "servicePhone": "800156056"
+    },
+    "birthday": "2014-24-04",
+    "ip": "165.246.60.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Situation bag address whatever. Grow form lay beyond rate herself meeting. Evening here need.\nFormer recently carry determine sign development. College west hotel message specific today.",
+        "bio": "Sound college traditional however sing. Own voice matter executive author someone whole. Type bill feel down human item leg.\nFew government second. Ever nothing develop clearly power."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
