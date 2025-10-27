@@ -1,0 +1,25 @@
+{
+    "name": "Adrienne Perry",
+    "age": 65,
+    "address": {
+        "street": "Joseph Brook",
+        "city": "Rodgersfurt",
+        "state": "Texas",
+        "zip": "75225"
+    },
+    "contact": {
+        "phone": "521.893.9327x125",
+        "servicePhone": "800605601"
+    },
+    "birthday": "1960-14-08",
+    "ip": "29.196.44.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Address government prepare lose be. Hit only possible prevent.\nReady opportunity much. Memory clearly final politics support.",
+        "bio": "Son consumer section bar president design kind serious. List available necessary husband computer recent alone. War scene reflect religious."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
