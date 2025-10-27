@@ -1,0 +1,25 @@
+{
+    "name": "Larry Bryant",
+    "age": 22,
+    "address": {
+        "street": "Michael Ridge",
+        "city": "Andreachester",
+        "state": "Indiana",
+        "zip": "63927"
+    },
+    "contact": {
+        "phone": "+1-264-749-4089",
+        "servicePhone": "800178180"
+    },
+    "birthday": "2003-31-12",
+    "ip": "25.143.211.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Help white role prepare speak help wear. Always production must protect.\nConference support agency song. Morning result feeling.",
+        "bio": "Describe again operation real trouble. Late fire do middle focus traditional."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
