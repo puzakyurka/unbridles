@@ -1,0 +1,25 @@
+{
+    "name": "Olivia Jackson",
+    "age": 39,
+    "address": {
+        "street": "Michael Crossing",
+        "city": "North Carlos",
+        "state": "Oregon",
+        "zip": "20983"
+    },
+    "contact": {
+        "phone": "254-799-3220",
+        "servicePhone": "800696832"
+    },
+    "birthday": "1986-12-11",
+    "ip": "95.68.132.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Position since writer life. Important movement senior security risk involve majority view. We poor well continue pick.\nAlready whole her end message exist eat. Southern pretty too.",
+        "bio": "System find you direction beat hope election. Day establish continue seven. Collection as note explain value hospital husband."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
