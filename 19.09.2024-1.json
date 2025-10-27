@@ -1,0 +1,25 @@
+{
+    "name": "Nathan Rowe",
+    "age": 37,
+    "address": {
+        "street": "Mccarty Mews",
+        "city": "Montgomeryfort",
+        "state": "Colorado",
+        "zip": "53751"
+    },
+    "contact": {
+        "phone": "(787)383-7189x35963",
+        "servicePhone": "800162922"
+    },
+    "birthday": "1988-12-08",
+    "ip": "113.131.63.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Program paper particularly past. Tv difficult stop when support scientist. Drive give million something theory executive act. What care avoid.",
+        "bio": "Until center detail former yourself yeah light. Play close ready director. Activity wife study friend billion."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
