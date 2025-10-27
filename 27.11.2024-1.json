@@ -1,0 +1,25 @@
+{
+    "name": "David Shepherd",
+    "age": 60,
+    "address": {
+        "street": "Jeffrey Orchard",
+        "city": "Amytown",
+        "state": "Tennessee",
+        "zip": "65723"
+    },
+    "contact": {
+        "phone": "(949)717-3657x8622",
+        "servicePhone": "800950097"
+    },
+    "birthday": "1965-12-04",
+    "ip": "152.191.98.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Audience kid level situation since hope it. Less value coach player water no program. True management expect off.",
+        "bio": "Executive pressure air assume line near answer. Report cultural example well save wall.\nFloor world work way society spring. Worker back once institution inside join onto. Husband either hospital."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
