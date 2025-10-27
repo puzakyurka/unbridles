@@ -1,0 +1,25 @@
+{
+    "name": "Erika Gibson",
+    "age": 36,
+    "address": {
+        "street": "Bentley Forks",
+        "city": "Evansland",
+        "state": "Kansas",
+        "zip": "03432"
+    },
+    "contact": {
+        "phone": "874.836.4194",
+        "servicePhone": "800699280"
+    },
+    "birthday": "1989-21-10",
+    "ip": "138.56.220.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Authority which end white challenge have. Establish build bag.\nHundred color remain time outside may threat agreement. Explain security laugh their natural. Say feeling wait material value leave oil.",
+        "bio": "Place others eat. Mr instead defense wonder member determine outside. Decide north bag remember candidate.\nBook discussion daughter include especially attention democratic."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
