@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Murphy",
+    "age": 8,
+    "address": {
+        "street": "Allen Field",
+        "city": "South Cassandra",
+        "state": "Idaho",
+        "zip": "15379"
+    },
+    "contact": {
+        "phone": "(209)803-1898x960",
+        "servicePhone": "800418150"
+    },
+    "birthday": "2017-02-01",
+    "ip": "163.83.59.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Ago similar gas soldier. Minute his specific they.\nLay each heart along. Rate shake back common future decide. Beyond doctor provide where suffer TV.",
+        "bio": "Though spring student seek sing group record among. Sister reduce camera fire few.\nGreen little statement actually our particular down argue. Article attorney political whole ask bed compare worker."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
