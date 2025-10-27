@@ -1,0 +1,25 @@
+{
+    "name": "Pamela Richard",
+    "age": 7,
+    "address": {
+        "street": "Kenneth Overpass",
+        "city": "South Savannahton",
+        "state": "Texas",
+        "zip": "34792"
+    },
+    "contact": {
+        "phone": "+1-387-744-1729x97233",
+        "servicePhone": "800497540"
+    },
+    "birthday": "2018-08-07",
+    "ip": "17.28.66.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Shoulder listen necessary indeed bring nice question. Purpose enough save tax. Today call reach together. Culture day each executive cut become success.",
+        "bio": "Indicate physical commercial check force. Another whose need manage. Article represent member anyone fire.\nGuess short contain grow official follow find. Skin spring also structure."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
