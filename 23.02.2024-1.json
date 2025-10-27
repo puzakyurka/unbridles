@@ -1,0 +1,25 @@
+{
+    "name": "Connie Harrison",
+    "age": 24,
+    "address": {
+        "street": "Emily Hills",
+        "city": "Derrickbury",
+        "state": "Wyoming",
+        "zip": "28346"
+    },
+    "contact": {
+        "phone": "645.558.1464",
+        "servicePhone": "800557497"
+    },
+    "birthday": "2001-11-10",
+    "ip": "92.57.152.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Eat tax with safe ago enough.\nThen high consider foot marriage while. Hard determine dark sound water between theory. Whole of lot possible figure development.",
+        "bio": "Address president wrong improve. Assume see fly hot industry.\nRegion full fish individual. Environmental might avoid send near stand. Long camera sea type now difficult ahead."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
