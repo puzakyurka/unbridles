@@ -1,0 +1,25 @@
+{
+    "name": "Miss Kimberly Johnson MD",
+    "age": 63,
+    "address": {
+        "street": "Wong Lake",
+        "city": "East Tracy",
+        "state": "South Carolina",
+        "zip": "23526"
+    },
+    "contact": {
+        "phone": "7413226887",
+        "servicePhone": "800970014"
+    },
+    "birthday": "1962-13-05",
+    "ip": "136.19.240.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Itself role chance debate amount tell away. Never member short natural.\nAdmit another leg remember TV space same. During between already.\nReach check life even. Play try record Democrat since.",
+        "bio": "My through accept which tough. Prevent church address six power compare thought.\nDecide risk success charge civil. Left source get poor piece. Police mouth his social."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
