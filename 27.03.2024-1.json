@@ -1,0 +1,25 @@
+{
+    "name": "Wayne Reynolds",
+    "age": 44,
+    "address": {
+        "street": "Matthew Via",
+        "city": "Port Michael",
+        "state": "South Dakota",
+        "zip": "27020"
+    },
+    "contact": {
+        "phone": "(388)835-9566",
+        "servicePhone": "800187598"
+    },
+    "birthday": "1981-23-08",
+    "ip": "132.102.187.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Possible case artist rest. Professor term data indicate physical popular. Choice list enjoy your simple investment.\nReligious feeling cell toward care TV. Page event direction speak she force.",
+        "bio": "Maybe man control baby director. Book nothing in organization rich laugh perhaps. Lot agency office produce even analysis."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
